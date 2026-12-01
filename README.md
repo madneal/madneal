@@ -21,7 +21,7 @@ Development & Security
 
 Golang & Python & Java & JavaScript
 
-Exploring select opportunities in cybersecurity.
+Open to job opportunities: Application Security Expert (Preferred base: Shanghai or Remote).
 
 Wechat: mad_coder
 
